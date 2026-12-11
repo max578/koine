@@ -1,5 +1,7 @@
 # koine (development version)
 
+* Attaching the package prints a message: this is a development release, all
+  exports are experimental, and it is not on CRAN.
 * The package has a logo.
 * README lists related packages and carries check, coverage and r-universe
   badges.
