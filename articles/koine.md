@@ -601,13 +601,13 @@ package versions follow.
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.5 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -625,29 +625,29 @@ sessionInfo()
 #> [1] koine_0.3.1.9000
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] gtable_0.3.6         tensorA_0.36.2.1     xfun_0.62           
-#>  [4] bslib_0.12.0         ggplot2_4.0.3        htmlwidgets_1.6.4   
-#>  [7] lattice_0.22-9       vctrs_0.7.3          tools_4.6.1         
-#> [10] Rdpack_2.6.6         generics_0.1.4       parallel_4.6.1      
-#> [13] tibble_3.3.1         pkgconfig_2.0.3      Matrix_1.7-5        
-#> [16] checkmate_2.3.4      RColorBrewer_1.1-3   S7_0.2.2            
+#>  [1] gtable_0.3.6         tensorA_0.36.2.1     xfun_0.63           
+#>  [4] bslib_0.12.0         ggplot2_4.0.5        htmlwidgets_1.6.4   
+#>  [7] lattice_0.23-1       vctrs_0.7.4          tools_4.6.2         
+#> [10] Rdpack_2.6.6         generics_0.1.4       parallel_4.6.2      
+#> [13] tibble_3.3.1         pkgconfig_2.0.3      Matrix_1.7-6        
+#> [16] checkmate_2.3.4      RColorBrewer_1.1-3   S7_1.0.1            
 #> [19] desc_1.4.3           distributional_0.9.0 lifecycle_1.0.5     
-#> [22] compiler_4.6.1       farver_2.1.2         stringr_1.6.0       
-#> [25] textshaping_1.0.5    Brobdingnag_1.3-1    htmltools_0.5.9     
-#> [28] sass_0.4.10          yaml_2.3.12          pillar_1.11.1       
+#> [22] compiler_4.6.2       farver_2.1.2         stringr_1.6.0       
+#> [25] textshaping_1.1.0    Brobdingnag_1.3-1    htmltools_0.5.9     
+#> [28] sass_0.5.0           yaml_2.3.12          pillar_1.11.1       
 #> [31] pkgdown_2.2.1        nloptr_2.2.1         jquerylib_0.1.4     
-#> [34] MASS_7.3-65          cachem_1.1.0         reformulas_0.4.4    
+#> [34] MASS_7.3-66          cachem_1.1.0         reformulas_0.4.4    
 #> [37] bridgesampling_1.2-1 boot_1.3-32          abind_1.4-8         
-#> [40] nlme_3.1-169         posterior_1.7.0      tidyselect_1.2.1    
-#> [43] digest_0.6.39        mvtnorm_1.4-2        stringi_1.8.9       
-#> [46] dplyr_1.2.1          labeling_0.4.3       splines_4.6.1       
-#> [49] fastmap_1.2.0        grid_4.6.1           cli_3.6.6           
+#> [40] nlme_3.1-171         posterior_1.8.1      tidyselect_1.2.1    
+#> [43] digest_0.6.39        mvtnorm_1.5-0        stringi_1.8.9       
+#> [46] dplyr_1.2.1          labeling_0.4.3       splines_4.6.2       
+#> [49] fastmap_1.2.0        grid_4.6.2           cli_3.6.6           
 #> [52] magrittr_2.0.5       loo_2.10.1           withr_3.0.3         
 #> [55] scales_1.4.0         backports_1.5.1      rmarkdown_2.32      
-#> [58] matrixStats_1.5.0    otel_0.2.0           lme4_2.1-0          
-#> [61] ragg_1.5.2           coda_0.19-4.1        evaluate_1.0.5      
+#> [58] matrixStats_1.5.0    otel_0.3.0           lme4_2.1-0          
+#> [61] ragg_1.6.0           coda_0.19-4.1        evaluate_1.0.5      
 #> [64] knitr_1.52           rbibutils_2.4.1      viridisLite_0.4.3   
 #> [67] rlang_1.3.0          Rcpp_1.1.2           glue_1.8.1          
 #> [70] minqa_1.2.8          jsonlite_2.0.0       R6_2.6.1            
-#> [73] systemfonts_1.3.2    fs_2.1.0
+#> [73] systemfonts_1.3.6    fs_2.1.0
 ```
